@@ -113,7 +113,7 @@ Standard 5-field cron schedule syntax:
 ```
 
 Practical crontab entries:
-```cron
+```bash
 # Run process monitor every 5 minutes
 */5 * * * * /home/student/scripts/monitor.sh nginx >> /home/student/cron.log 2>&1
 

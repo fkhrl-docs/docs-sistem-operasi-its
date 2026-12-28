@@ -113,7 +113,7 @@ Format 5 kolom ekspresi cron:
 ```
 
 Contoh jadwal praktis:
-```cron
+```bash
 # Jalankan skrip monitoring setiap 5 menit
 */5 * * * * /home/student/scripts/monitor.sh nginx >> /home/student/cron.log 2>&1
 
