@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# VitePress build & cache
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+
+# Local AI / agent prompts
+.agents/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
