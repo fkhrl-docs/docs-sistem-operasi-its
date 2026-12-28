@@ -1,0 +1,26 @@
+{
+  "name": "docs-sistem-operasi-its",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bilingual Operating Systems learning documentation built with VitePress and Catppuccin theme",
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "keywords": [
+    "operating-systems",
+    "sistem-operasi",
+    "vitepress",
+    "catppuccin",
+    "documentation",
+    "its"
+  ],
+  "license": "MIT"
+}
