@@ -1,5 +1,6 @@
 import { defineConfig } from 'vitepress'
 import { withMermaid } from 'vitepress-plugin-mermaid'
+import { navEn, navId } from './nav'
 
 export default withMermaid(
   defineConfig({
@@ -56,6 +57,7 @@ export default withMermaid(
         description:
           'Dokumentasi Pembelajaran Sistem Operasi: Konsep, Praktikum Linux, dan Pengayaan Docker',
         themeConfig: {
+          nav: navId,
           editLink: {
             pattern:
               'https://github.com/fkhrl-docs/docs-sistem-operasi-its/edit/main/docs/:path',
@@ -79,6 +81,7 @@ export default withMermaid(
         description:
           'Operating Systems Learning Documentation: Core Concepts, Linux Practicum Labs, and Docker Enrichment',
         themeConfig: {
+          nav: navEn,
           editLink: {
             pattern:
               'https://github.com/fkhrl-docs/docs-sistem-operasi-its/edit/main/docs/:path',
